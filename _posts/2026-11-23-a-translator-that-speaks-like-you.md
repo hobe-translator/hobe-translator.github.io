@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "会说话的翻译 | A Translator That Speaks Like You | مترجم يتكلم مثلك"
-date: 2026-11-23 10:00:00 +0800
+date: 2026-11-23 00:30:00 +0800
 ---
 
 <div class="post-content-zh">
