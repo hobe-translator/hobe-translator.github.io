@@ -19,7 +19,7 @@ title: Hobe
       <div class="hero-content">
         <img src="/assets/images/Hobe.png" alt="Hobe Logo" class="hero-logo">
         <h1>Hobe Translator</h1>
-        <p class="hero-description">Professional Chinese-Arabic Translation Tool</p>
+        <p class="hero-description">Professional Chinese ⇆ Arabic translation — Arabic output in spoken Levantine</p>
       </div>
     </div>
 
@@ -53,11 +53,12 @@ title: Hobe
       <div class="feature-section">
         <h2>Key Features</h2>
         <ul>
-          <li>🌐 Bidirectional translation between Chinese and Arabic</li>
-          <li>🎯 Translation engine optimized for Arabic</li>
-          <li>🎨 Full RTL (Right-to-Left) interface support</li>
-          <li>🎤 Accurate voice recognition with support for audio file upload</li>
-          <li>✨ Smart text refinement: intelligently polishes your input, whether from voice or typing</li>
+          <li>🌐 Bidirectional Chinese ⇆ Arabic translation: Chinese input in Simplified or Traditional, Chinese output always in Simplified</li>
+          <li>🎯 Arabic output in spoken Levantine (Palestinian variant) — everyday wording, not formal MSA</li>
+          <li>🖼️ Two-phase image translation: text in a photo is recognized as soon as you pick it; choose the target language and the translation is rendered back in place</li>
+          <li>🎤 Speech to text (with audio file upload) and text to speech — hear translations read aloud</li>
+          <li>📖 Shared glossary keeps food, culture and proper-noun translations consistent</li>
+          <li>✨ Smart text refinement: polishes your input, whether from voice or typing</li>
           <li>📸 Generate bilingual translation images for easy sharing</li>
         </ul>
       </div>
@@ -65,6 +66,10 @@ title: Hobe
       <div class="feature-section">
         <h2>Featured Use Cases</h2>
         <div class="use-cases">
+          <div class="use-case">
+            <h3>Photo Translation in Place</h3>
+            <p>Photograph a menu, sign or screenshot and get the translation rendered right on the image — read it at a glance instead of copying text around.</p>
+          </div>
           <div class="use-case">
             <h3>Voice to Polished Text</h3>
             <p>Record your thoughts or upload audio files, and get professionally formatted text. Perfect for taking voice notes or creating documents hands-free.</p>
@@ -99,7 +104,7 @@ title: Hobe
       <div class="hero-content">
         <img src="/assets/images/Hobe.png" alt="Hobe Logo" class="hero-logo">
         <h1>مترجم هوبي</h1>
-        <p class="hero-description">أداة احترافية للترجمة بين الصينية والعربية</p>
+        <p class="hero-description">ترجمة احترافية بين الصينية والعربية — والنتيجة بالعربية الشامية المنطوقة</p>
       </div>
     </div>
 
@@ -133,11 +138,12 @@ title: Hobe
       <div class="feature-section">
         <h2>الميزات الرئيسية</h2>
         <ul>
-          <li>🌐 ترجمة ثنائية الاتجاه بين الصينية والعربية</li>
-          <li>🎯 محرك ترجمة مُحسّن للغة العربية</li>
-          <li>🎨 دعم كامل لواجهة RTL</li>
-          <li>🎤 التعرف الدقيق على الصوت مع دعم تحميل الملفات الصوتية</li>
-          <li>✨ تحسين النص الذكي: يصقل مدخلاتك بذكاء، سواء كانت صوتية أو مكتوبة</li>
+          <li>🌐 ترجمة ثنائية الاتجاه بين الصينية والعربية: الإدخال بالصينية المبسّطة أو التقليدية، والنتيجة دائماً بالمبسّطة</li>
+          <li>🎯 النتيجة بالعربية الشامية المنطوقة (اللهجة الفلسطينية) — بكلمات الحياة اليومية لا بالفصحى</li>
+          <li>🖼️ ترجمة الصور على مرحلتين: يقرأ هوبي نص الصورة فور اختيارك له، تختار لغة الهدف فتُكتب الترجمة مكان النص الأصلي</li>
+          <li>🎤 تحويل الصوت إلى نص (مع دعم تحميل الملفات الصوتية) وقراءة الترجمات بصوت مسموع</li>
+          <li>📖 معجم مشترك يوحّد ترجمة أسماء الأطعمة والمصطلحات الثقافية والأعلام</li>
+          <li>✨ تحسين النص الذكي: يصقل مدخلاتك، سواء كانت صوتية أو مكتوبة</li>
           <li>📸 إنشاء صور ترجمة ثنائية اللغة للمشاركة بسهولة</li>
         </ul>
       </div>
@@ -145,6 +151,10 @@ title: Hobe
       <div class="feature-section">
         <h2>حالات الاستخدام المميزة</h2>
         <div class="use-cases">
+          <div class="use-case">
+            <h3>ترجمة الصور في مكانها</h3>
+            <p>صوّر قائمة طعام أو لافتة أو لقطة شاشة، فتُترجم النصوص وتُكتب الترجمة على الصورة نفسها — اقرأها بنظرة واحدة بدل نقل النص يدوياً.</p>
+          </div>
           <div class="use-case">
             <h3>تحويل الصوت إلى نص منقح</h3>
             <p>سجل أفكارك أو قم بتحميل الملفات الصوتية، واحصل على نص منسق احترافياً. مثالي لتدوين الملاحظات الصوتية أو إنشاء المستندات بدون استخدام اليدين.</p>
@@ -179,7 +189,7 @@ title: Hobe
       <div class="hero-content">
         <img src="/assets/images/Hobe.png" alt="Hobe Logo" class="hero-logo">
         <h1>Hobe Translator</h1>
-        <p class="hero-description">专业的中阿互译工具</p>
+        <p class="hero-description">专业中阿互译 —— 阿语译文地道黎凡特口语</p>
       </div>
     </div>
 
@@ -213,11 +223,12 @@ title: Hobe
       <div class="feature-section">
         <h2>特色功能</h2>
         <ul>
-          <li>🌐 支持中文与阿拉伯语的双向翻译</li>
-          <li>🎯 针对阿拉伯语优化的翻译引擎</li>
-          <li>🎨 完整支持阿拉伯语从右到左（RTL）的界面布局</li>
-          <li>🎤 精准的语音识别，支持音频文件上传</li>
-          <li>✨ 智能文本优化：自动优化您的输入内容，无论是语音输入还是手动输入</li>
+          <li>🌐 中阿双向翻译：中文简繁皆可输入，译文统一输出简体</li>
+          <li>🎯 阿语译文地道黎凡特口语（巴勒斯坦口音），日常用词而非书面语</li>
+          <li>🖼️ 两阶段图片翻译：选图即识别图中文字，点选目标语言后译文原位回填</li>
+          <li>🎤 语音转文字（支持音频文件上传）+ 译文朗读，开口就能听</li>
+          <li>📖 共享词汇表：食物、文化专有名词与译名全程统一</li>
+          <li>✨ 智能文本优化：自动润色您的输入，无论是语音输入还是手动输入</li>
           <li>📸 生成双语对照翻译图片，方便分享</li>
         </ul>
       </div>
@@ -225,6 +236,10 @@ title: Hobe
       <div class="feature-section">
         <h2>特色用例</h2>
         <div class="use-cases">
+          <div class="use-case">
+            <h3>图片原位翻译</h3>
+            <p>拍下菜单、路牌或截图，译文直接覆盖在图片原文位置 —— 一眼可读，无需手动复制文字。</p>
+          </div>
           <div class="use-case">
             <h3>语音转优质文本</h3>
             <p>录制想法或上传音频文件，即可获得专业格式的文本。完美适用于语音笔记或免手动创建文档。</p>
