@@ -17,9 +17,8 @@ description:
     With optimized Arabic language support, RTL layout, voice input and playback features.
     Clean interface design and fast translation response make your translation work more efficient.
   ar: >-
-    أداة احترافية للترجمة بين الصينية والعربية. هوبي متخصص في الترجمة بين اللغتين الصينية والعربية.
-    يتميز بدعم محسّن للغة العربية، وتخطيط RTL، وميزات الإدخال الصوتي والتشغيل.
-    تصميم واجهة نظيف واستجابة ترجمة سريعة تجعل عملك في الترجمة أكثر كفاءة.
+    هوب بترجم بين الصينية والعربية الشامية للتواصل الحقيقي — ليكون الطرفين يحكوا لغتهم الأم ويفهموا بعض، والنبرة كمان.
+    تطبيق آيفون مجاني على App Store.
 
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.hobe.chat" # the base hostname & protocol for your site
