@@ -48,8 +48,14 @@ lang: ar
   margin: 1.5rem 0 0.75rem;
 }
 
+.app-store-badge a {
+  display: inline-block;
+  line-height: 0;
+}
+
 .app-store-badge img {
   display: inline-block;
+  vertical-align: middle;
 }
 
 .fine-print {
