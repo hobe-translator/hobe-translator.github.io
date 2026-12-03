@@ -32,12 +32,14 @@
   <title>{{ site.title }}</title>
   <meta property="og:title" content="{{ site.title }}" />
   <meta name="twitter:title" content="{{ site.title }}" />
-  <meta name="description" content="{{ site.description[page.lang | default: site.default_lang] }}" />
-  <meta property="og:description" content="{{ site.description[page.lang | default: site.default_lang] }}" />
-  <meta name="twitter:description" content="{{ site.description[page.lang | default: site.default_lang] }}" />
+  {%- assign desc_lang = page.lang | default: site.default_lang -%}
+  {%- assign desc = site.description[desc_lang] -%}
+  <meta name="description" content="{{ desc }}" />
+  <meta property="og:description" content="{{ desc }}" />
+  <meta name="twitter:description" content="{{ desc }}" />
 
   <!-- 自定义 meta 标签 -->
-  <meta name="keywords" content="Hobe,翻译,中文,阿拉伯语,互译,在线翻译,translation,chinese,arabic,translate online,هوبي,الترجمة,الصينية,العربية">
+  <meta name="keywords" content="هوبي, Hobe, ترجمة, الصينية, العربية, الشامية, اللهجة الشامية, ترجمة صيني عربي, App Store, آيفون">
   <meta name="author" content="{{ site.author }}">
   <meta name="robots" content="index, follow">
 
