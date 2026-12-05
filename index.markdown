@@ -4,23 +4,9 @@ title: Hobe
 lang: ar
 ---
 
-<!--
-  官网 v4 — 2026-12-05 用户裁定（看过设计稿后确认上线）。
-  首页 = Saja 的信，排成真文字（可选中、可搜索、可缩放），单语阿语、RTL。
-  设计稿与核验记录：hobe 仓 docs/marketing-site-v4/。
-  信文依据 hobe 仓 docs/promotion/_source/saja-instagram-2026-12/TRANSCRIPT.md（2026-12-05 第二次订正版），
-  本段 HTML 由程序从该转录生成，不手工改字。要改信文，先改转录并重新核对原图。
-  原图的行以 <br> 保留；640px 以下取消 <br>，改为自然折行。
--->
-
 <div class="hb-stage">
 
-  <article class="hb-letter" aria-labelledby="hb-letter-title">
-    <div class="hb-letter-head">
-      <span class="hb-letter-kicker" id="hb-letter-title">رسالة من ساجا</span>
-      <span class="hb-letter-date" dir="ltr">12 · 2026</span>
-    </div>
-
+  <article class="hb-letter" aria-label="مين منا ما بيعرف الصين والتطور الي هناك كلنا">
     <div class="hb-letter-body">
       <p class="hb-lines">مين منا ما بيعرف الصين والتطور الي هناك كلنا<br>
         شايفينها هي بلد المستقبل<br>
@@ -76,7 +62,7 @@ lang: ar
     border: 1px solid var(--hb-hairline);
     border-radius: var(--hb-radius);
     box-shadow: var(--hb-shadow);
-    padding: clamp(1.5rem, 4.5vw, 3rem) clamp(1.25rem, 4.5vw, 3.25rem) clamp(1.75rem, 4.5vw, 2.75rem);
+    padding: clamp(1.75rem, 5vw, 3.5rem) clamp(1.25rem, 4.5vw, 3.25rem) clamp(1.75rem, 4.5vw, 2.75rem);
     position: relative;
     overflow: hidden;
     font-size: clamp(1.125rem, .35vw + 1.03rem, 1.3125rem);
@@ -91,28 +77,6 @@ lang: ar
     top: 0;
     height: 4px;
     background: linear-gradient(90deg, var(--hb-accent-soft), var(--hb-accent));
-  }
-
-  .hb-letter-head {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding-bottom: 1rem;
-    margin-bottom: 1.75rem;
-    border-bottom: 1px solid var(--hb-hairline);
-  }
-
-  .hb-letter-kicker {
-    font-size: .875rem;
-    font-weight: 700;
-    color: var(--hb-accent);
-  }
-
-  .hb-letter-date {
-    font-size: .875rem;
-    color: var(--hb-ink-faint);
-    font-variant-numeric: tabular-nums;
   }
 
   .hb-letter-body p {
