@@ -1,90 +1,243 @@
+/* ==========================================================================
+   Hobe 官网 — 全站基础样式（v4，2026-12-05）
+   --------------------------------------------------------------------------
+   - 页面专用样式写在各自的 layout / include 里；这里只放令牌、基础规则和页头页脚。
+   - 类名一律带 hb- 前缀：主题 minima 也随站点加载，它的 .wrapper / .page-content /
+     .site-header 等类名不能与本站类名相同，否则线上样式会互相覆盖。
+   - --text-color / --text-light / --border-color / --primary-color / --primary-light
+     是旧类名（文章页、旧页脚）仍在用的变量名，保留，改为指向新令牌。
+   ========================================================================== */
+
+/* ---------- 令牌 ---------- */
 :root {
-  /* 浅色模式变量 */
-  --primary-light: #fff5f2;
-  --primary-color: #007AFF;
-  --primary-color-dark: #0056b3;
-  --background-color: #ffffff;
-  --text-color: #333333;
-  --text-light: #666666;
-  --border-color: #eeeeee;
+  color-scheme: light dark;
+
+  --hb-paper: #fbf6f1;        /* 信纸：暖纸色 */
+  --hb-paper-deep: #f3ebe2;   /* 页面底色，比信纸略深 */
+  --hb-ink: #2b2622;          /* 墨色：暖近黑 */
+  --hb-ink-soft: #6b625b;     /* 次级文字 */
+  --hb-ink-faint: #706760;    /* 最浅的小字（对纸 5.15:1，对页面底 4.68:1） */
+  --hb-accent: #995a46;       /* 强调色：图标珊瑚粉加深到对纸 5.01:1 */
+  --hb-accent-soft: #f1d9cf;
+  --hb-hairline: #e3d8cd;     /* 细线 */
+  --hb-card: #fffdfb;         /* 卡片 */
+  --hb-on-ink: #fffaf6;       /* 实心按钮上的文字 */
+  --hb-shadow: 0 1px 2px rgba(60, 40, 30, .06), 0 12px 32px -12px rgba(60, 40, 30, .18);
+
+  --hb-font: "Noto Naskh Arabic", "SF Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+  --hb-pad: clamp(1.25rem, 4.5vw, 3.5rem);
+  --hb-max: 1120px;
+  --hb-radius: 18px;
+
+  /* 旧类名沿用的变量名（文章页、旧样式里在用），指向新令牌 */
+  --background-color: var(--hb-paper-deep);
+  --text-color: var(--hb-ink);
+  --text-light: var(--hb-ink-soft);
+  --border-color: var(--hb-hairline);
+  --primary-color: var(--hb-accent);
+  --primary-color-dark: var(--hb-ink);
+  --primary-light: var(--hb-paper);
   --header-height: 60px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* 深色模式变量 */
-    --primary-light: #1a1a1a;
-    --primary-color: #3b82f6;
-    --primary-color-dark: #60a5fa;
-    --background-color: #121212;
-    --text-color: #e5e5e5;
-    --text-light: #a3a3a3;
-    --border-color: #2a2a2a;
+    --hb-paper: #241f1c;
+    --hb-paper-deep: #171412;
+    --hb-ink: #f0e9e2;
+    --hb-ink-soft: #b8aea5;
+    --hb-ink-faint: #948a82;
+    --hb-accent: #e6a18a;
+    --hb-accent-soft: #3d2a23;
+    --hb-hairline: #3b332e;
+    --hb-card: #2b2521;
+    --hb-on-ink: #1c1714;
+    --hb-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 12px 32px -12px rgba(0, 0, 0, .55);
   }
+}
+
+/* ---------- 字体（自托管，OFL 1.1，许可见 assets/fonts/OFL-NotoNaskhArabic.txt） ---------- */
+@font-face {
+  font-family: "Noto Naskh Arabic";
+  src: url("../fonts/NotoNaskhArabic-arabic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- 基础 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  line-height: 1.6;
-  color: var(--text-color);
-  background-color: var(--background-color);
-  transition: background-color 0.3s ease, color 0.3s ease;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--hb-paper-deep);
+  color: var(--hb-ink);
+  font-family: var(--hb-font);
+  font-size: 1rem;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color .3s ease, color .3s ease;
 }
 
-/* 链接样式 */
+main { flex: 1 0 auto; }
+
 a {
-  color: var(--primary-color);
-  transition: color 0.3s ease;
+  color: var(--hb-accent);
+  text-decoration-skip-ink: auto;
 }
 
-a:hover {
-  color: var(--primary-color-dark);
-}
+a:hover { color: var(--hb-ink); }
 
-/* 按钮样式 */
-button {
-  background-color: var(--background-color);
-  color: var(--text-color);
-  border: 1px solid var(--border-color);
-  transition: all 0.3s ease;
-}
-
-button:hover {
-  background-color: var(--primary-light);
-}
-
-/* 卡片和容器样式 */
-.hero {
-  background: var(--primary-light) !important;
-}
-
-.site-header {
-  background-color: var(--background-color) !important;
-  border-bottom: 1px solid var(--border-color) !important;
-}
-
-.site-footer {
-  background-color: var(--primary-light) !important;
-}
-
-/* 文本样式 */
-h1, h2, h3, h4, h5, h6 {
-  color: var(--text-color);
-}
-
-p {
-  color: var(--text-color);
-}
-
-/* 图片样式 */
+/* 接管主题对图片的全局规则 */
 img {
+  max-width: 100%;
+  height: auto;
   opacity: 1;
-  transition: opacity 0.3s ease;
 }
 
-@media (prefers-color-scheme: dark) {
-  img {
-    opacity: 0.9;  /* 在深色模式下稍微降低图片亮度 */
+:focus-visible {
+  outline: 2px solid var(--hb-accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.hb-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- 页头 ---------- */
+.hb-masthead {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--hb-paper-deep) 88%, transparent);
+  -webkit-backdrop-filter: saturate(1.4) blur(12px);
+  backdrop-filter: saturate(1.4) blur(12px);
+  border-bottom: 1px solid var(--hb-hairline);
+}
+
+/* 不支持 color-mix 的旧浏览器：直接用不透明底色 */
+@supports not (background: color-mix(in srgb, red 50%, transparent)) {
+  .hb-masthead { background: var(--hb-paper-deep); }
+}
+
+.hb-masthead-inner {
+  max-width: var(--hb-max);
+  margin: 0 auto;
+  padding: .7rem var(--hb-pad);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.hb-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  text-decoration: none;
+  color: var(--hb-ink);
+}
+
+/* 文章页是 LTR，页头这一行保持 RTL，品牌图标始终在名称旁、方向一致 */
+.hb-brand, .hb-cta { direction: rtl; unicode-bidi: isolate; }
+
+.hb-brand-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  display: block;
+  flex: none;
+}
+
+.hb-brand-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hb-cta {
+  position: relative;
+  isolation: isolate;
+  flex: none;
+  font-size: .9375rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  color: var(--hb-on-ink);
+  background: var(--hb-ink);
+  padding: .62rem 1.1rem .7rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: transform .15s ease;
+}
+
+.hb-cta:hover {
+  color: var(--hb-on-ink);
+  transform: translateY(-1px);
+}
+
+/* 触屏点击目标 ≥ 44px：伪元素向外扩出透明点击区，不改变视觉尺寸 */
+.hb-cta::after {
+  content: "";
+  position: absolute;
+  inset: -6px -2px;
+}
+
+/* ---------- 页脚 ---------- */
+.hb-colophon {
+  max-width: var(--hb-max);
+  width: 100%;
+  margin: 0 auto;
+  padding: 1.5rem var(--hb-pad) 2.25rem;
+  border-top: 1px solid var(--hb-hairline);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem 1.75rem;
+  font-size: .8125rem;
+  color: var(--hb-ink-faint);
+  line-height: 1.8;
+  text-align: center;
+}
+
+.hb-colophon p { margin: 0; white-space: nowrap; }
+
+.hb-colophon a {
+  color: var(--hb-ink-soft);
+  text-underline-offset: 3px;
+  white-space: nowrap;
+}
+
+.hb-colophon a:hover { color: var(--hb-ink); }
+
+/* ---------- 小屏 ---------- */
+@media (max-width: 420px) {
+  .hb-brand-name { font-size: 1.15rem; }
+  .hb-cta { padding: .58rem .9rem .66rem; font-size: .8125rem; }
+  .hb-colophon p { white-space: normal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
   }
-} 
+}
